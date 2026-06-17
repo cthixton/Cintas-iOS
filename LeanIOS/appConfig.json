@@ -25,10 +25,10 @@
     "androidUserAgentAdd": "median",
     "androidForceUserAgent": "",
     "androidSigningKey": "release",
-    "iosCustomHeaders": {},
-    "androidCustomHeaders": {},
     "injectMedianJS": true,
     "forceSessionCookieExpiry": 0,
+    "iosCustomHeaders": {},
+    "androidCustomHeaders": {},
     "version": 1
   },
   "navigation": {
@@ -411,7 +411,8 @@
     "iosCameraUsageDescription": "",
     "iosMicrophoneUsageDescription": "",
     "iOSATTUserTrackingDescription": "",
-    "iOSRequestATTConsentOnLoad": false
+    "iOSRequestATTConsentOnLoad": false,
+    "iosPhotoLibraryUsageDescription": ""
   },
   "developmentTools": {
     "enableWebConsoleLogs": false
